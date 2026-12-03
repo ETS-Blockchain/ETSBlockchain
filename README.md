@@ -1,3 +1,5 @@
+[![Argo CD status](https://argocd.etsmtl.club/api/badge?name=byzantium-website&showAppName=true)](https://argocd.etsmtl.club/applications/byzantium-website)
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
